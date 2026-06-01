@@ -2,7 +2,7 @@
 
 **KurcoTrava** es una aplicación nativa para Android diseñada para registrar, monitorizar y guardar el historial de actividades físicas y rutas deportivas. Inspirada en las grandes aplicaciones de tracking del mercado, pero con el toque personal y la energía de mi perro, Kurko.
 
-Esta aplicación ha sido desarrollada como parte de mi portfolio profesional en el Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM).
+Esta aplicación ha sido desarrollada como un proyecto personal e independiente para mi portfolio profesional.
 
 ## 🚀 Características Principales
 
@@ -44,5 +44,6 @@ Si deseas clonar y probar este proyecto en tu propia máquina, sigue estos pasos
 ## 👨‍💻 Autor
 
 **Alberto Jociles Ortega**
-*   Estudiante de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) en el IES Castelar.
+*   Desarrollador de Aplicaciones Multiplataforma.
+*   Proyecto personal e independiente.
 *   [Perfil de GitHub](https://github.com/albertojociles)
