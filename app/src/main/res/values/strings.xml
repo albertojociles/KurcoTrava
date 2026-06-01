@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">KurcoTrava</string>
+    <string name="mapbox_access_token" translatable="false">AQUI_VA_EL_TOKEN_DE_MAPBOX</string>
+</resources>
